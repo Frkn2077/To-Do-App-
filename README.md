@@ -4,12 +4,12 @@ Modern, kullanıcı dostu ve özellik açısından zengin bir not ve görev yön
 
 ## ✨ Özellikler
 
-### �� Kimlik Doğrulama
+###  Kimlik Doğrulama
 - **Güvenli Giriş Sistemi**: Test kullanıcısı ile giriş yapabilirsiniz
 - **Dinamik Navigasyon**: Giriş durumuna göre menü öğeleri değişir
 - **Profil Yönetimi**: Kullanıcı bilgilerini görüntüleme ve düzenleme
 
-### �� Modern Arayüz
+###  Modern Arayüz
 - **Dark/Light Mode**: Otomatik tema değiştirme
 - **Responsive Tasarım**: Tüm ekran boyutlarına uyumlu
 - **Modern UI/UX**: TailwindCSS ile şık tasarım
@@ -29,7 +29,7 @@ Modern, kullanıcı dostu ve özellik açısından zengin bir not ve görev yön
 - **Öncelik Sıralama**: Düşük, orta, yüksek öncelik seviyeleri
 - **Durum Filtreleme**: Tamamlanan ve bekleyen görevler
 
-### �� Kullanıcı Deneyimi
+### Kullanıcı Deneyimi
 - **Renkli Kartlar**: Öncelik ve kategoriye göre renk kodlaması
 - **Drag & Drop**: Görevleri sürükleyip sıralama (konsept)
 - **Tamamlama Animasyonu**: Görev tamamlandığında görsel geri bildirim
@@ -71,11 +71,31 @@ Modern, kullanıcı dostu ve özellik açısından zengin bir not ve görev yön
    - **iOS**: Xcode simülatörü veya fiziksel cihaz
    - **Web**: Tarayıcıda `w` tuşuna basın
 
-## �� Test Kullanıcısı
+##Test Kullanıcısı
 
 Uygulamayı test etmek için aşağıdaki bilgileri kullanabilirsiniz:
 
 - **E-posta**: `admin@test.com`
 - **Şifre**: `1`
 
-## �� Proje Yapısı
+##  Proje Yapısı
+Todoapp/
+├── app/ # Sayfa bileşenleri (Expo Router)
+│ ├── (tabs)/ # Tab navigasyonu
+│ ├── Homepage.tsx # Ana sayfa
+│ ├── loginpage.tsx # Giriş sayfası
+│ ├── register.tsx # Kayıt sayfası
+│ ├── profilepage.tsx # Profil sayfası
+│ └── ...
+├── components/ # Yeniden kullanılabilir bileşenler
+│ ├── AppBar.tsx # Üst çubuk
+│ ├── ModernFooter.tsx # Alt navigasyon
+│ ├── AddNote.tsx # Not ekleme modalı
+│ ├── Darkmode.tsx # Tema değiştirici
+│ └── ...
+├── contexts/ # Global state yönetimi
+│ ├── ThemeContext.tsx # Tema context'i
+│ └── AuthContext.tsx # Kimlik doğrulama context'i
+├── hooks/ # Custom React hooks
+├── constants/ # Sabitler ve renkler
+└── assets/ # Resimler ve fontlar
