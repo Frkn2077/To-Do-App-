@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "MiniTodoapp",
+    "slug": "MiniTodoapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/todo_logo.png",
+    "scheme": "todoapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "statusBarStyle": "default"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/todo_logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "navigationBarColor": "transparent",
+      "statusBarColor": "transparent"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/todo_logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/todo_logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "expo-router": {
+      "headerShown": false
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
